@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main()
+void main()
 {
     int password, i;
 
@@ -27,6 +27,6 @@ int main()
         printf("Mobile locked!\n");
     }
 
-    return 0;
+    
 }
 
